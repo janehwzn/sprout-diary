@@ -1,23 +1,36 @@
 <div align="center">
-  <img src="Resources/SproutDiaryIcon.png" width="132" alt="A hand-drawn peach diary with a smiling face and two little leaves">
+  <img src="Resources/SproutDiaryIcon.png" width="108" alt="Sprout Diary’s hand-drawn peach notebook icon">
 
   <h1>Sprout Diary · 小芽日记</h1>
 
-  <p><strong>A private journal for the little things.</strong><br>
-  A native macOS diary with hand-drawn moods, a sprout-filled calendar, and a password lock.</p>
+  <p><strong>A little space for your everyday life.</strong><br>
+  Write, notice how you feel, and revisit the days you’ve kept.<br>
+  A free, open-source Mac diary that works offline.</p>
 
-  <p><a href="#build-and-run">Build for Mac</a> · <a href="#privacy-and-password">Privacy</a> · <a href="#简体中文">简体中文</a> · <a href="LICENSE">MIT License</a></p>
+  <p><a href="#build-and-run"><strong>Build for Mac</strong></a> · <a href="#unlock-with-your-diary-password">Password lock</a> · <a href="#简体中文">简体中文</a> · <a href="LICENSE">MIT License</a></p>
 
-  <img src="docs/calendar-and-moods.png" width="760" alt="Sprout Diary’s paper calendar and five hand-drawn mood faces">
+  <img src="docs/diary-workspace.png" width="900" alt="Sprout Diary writing workspace with a calendar, entry list, mood picker, tags, and a sample diary entry">
 </div>
 
-## Make a little space to write
+## Unlock with your diary password
 
-- **Journal and mood** — Write an entry, choose a mood, and let your Mac save it as you go.
-- **Calendar** — A little sprout marks each day with an entry. Select a day to revisit it.
-- **Tags and search** — Filter by tag or date. Search titles, entries, tags, and mood names.
-- **Markdown export** — Take a single entry or your entire journal with you.
-- **Password lock** — Lock at any time with <kbd>⇧</kbd><kbd>⌘</kbd><kbd>L</kbd>. The app also locks after five minutes of inactivity, on sleep, and when the screen locks.
+Set a password the first time you open Sprout Diary. Each time you reopen the app or return to a locked diary, enter that password to see your entries. You can lock it anytime with <kbd>⇧</kbd><kbd>⌘</kbd><kbd>L</kbd>. It also locks after about five minutes of inactivity, on sleep, and when the Mac screen locks.
+
+<p align="center"><img src="docs/diary-password.png" width="700" alt="Sprout Diary’s locked screen with a diary password field and an Unlock Diary button"></p>
+
+## Write the day as it felt
+
+Give an entry a date, pick one of five hand-drawn moods, and add tags if you like. The diary saves as you write. A little green sprout marks each date with an entry.
+
+<p align="center"><img src="docs/calendar-and-moods.png" width="700" alt="A close-up of the hand-drawn calendar with a sprout marking a journal day, beside the five illustrated moods"></p>
+
+## Find a moment again
+
+Search titles, text, tags, or moods, or select a date or tag to narrow down the list. Export a single entry or your whole diary as Markdown whenever you want a portable copy.
+
+<p align="center"><img src="docs/diary-search.png" width="850" alt="Sprout Diary search showing one matching sample entry about a rainy day, opened in the writing pane"></p>
+
+<sub>These screenshots use a sample diary. The app interface is currently in Simplified Chinese.</sub>
 
 ## Build and run
 
@@ -30,7 +43,7 @@ cd sprout-diary
 open "build/Sprout Diary.app"
 ```
 
-Drag the built app to Applications to keep it handy. On first launch, choose a diary password and press <kbd>⌘</kbd><kbd>N</kbd> to write your first entry. The interface is currently in Simplified Chinese.
+Drag the built app to Applications to keep it handy. On first launch, choose a diary password and press <kbd>⌘</kbd><kbd>N</kbd> to write your first entry.
 
 ## Privacy and password
 
